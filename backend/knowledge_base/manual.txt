@@ -1,0 +1,1 @@
+M101 motor: normal temperature below 75 C; vibration below 4.5 mm/s. Above either limit, stop operation according to site procedure, isolate energy using authorized personnel and inspect bearings, alignment and cooling. Never touch energized equipment. These are fictional demonstration limits, not manufacturer specifications.

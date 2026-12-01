@@ -1,0 +1,22 @@
+[
+  {
+    "task": "Retrieve M101 temperature and vibration and assess against manual limits.",
+    "required": [
+      "89",
+      "7.2"
+    ],
+    "tools": [
+      "equipment_status",
+      "search_manual"
+    ]
+  },
+  {
+    "task": "What is 89 minus 75? Use calculator.",
+    "required": [
+      "14"
+    ],
+    "tools": [
+      "calculator"
+    ]
+  }
+]

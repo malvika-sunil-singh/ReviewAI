@@ -1,0 +1,12 @@
+[
+  {
+    "task": "Retrieve M101 readings and explain safe response to overheating.",
+    "required": [
+      "89"
+    ],
+    "tools": [
+      "equipment_status",
+      "search_manual"
+    ]
+  }
+]
